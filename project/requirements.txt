@@ -1,0 +1,6 @@
+PyQt6
+python-nmap
+pandas
+matplotlib
+plotly
+fpdf

@@ -1,0 +1,13 @@
+--- Nmap Scan Report for 192.168.1.100 ---
+
+[*] OPEN PORTS & SERVICES
+  - Port 21/tcp: ftp
+  - Port 22/tcp: ssh
+  - Port 23/tcp: telnet
+  - Port 80/tcp: http
+  - Port 139/tcp: netbios-ssn
+  - Port 445/tcp: netbios-ssn
+  - Port 3306/tcp: mysql
+
+[*] OPERATING SYSTEM
+  - Linux 2.6.9 - 2.6.33 (Confidence: 100%)
